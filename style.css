@@ -10,6 +10,7 @@ body {
   background: #f5f1eb;
   font-family: Arial, sans-serif;
   color: rgb(255, 255, 255);
+  background-color: rgb(244, 234, 203);
 }
 
 /* HEADER */
@@ -19,6 +20,7 @@ header {
   font-size: 34px;
   font-weight: bold;
   letter-spacing: 3px;
+  background-color: rgb(244, 234, 203);
 }
 
 /* HEADER GENERAL */
@@ -155,4 +157,29 @@ a {
 .revista h3,
 .revista p {
   color: rgb(0, 0, 0);
+  text-align: center;
+}
+
+.homebtn {
+  color: #111;
+  padding: 15px;
+}
+
+.luisvi {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.luisvi img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.luisvi img:hover {
+  transform: scale(1.05);
 }
